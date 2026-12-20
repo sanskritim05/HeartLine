@@ -1,0 +1,10 @@
+[project]
+name = "heartline-worker"
+version = "0.1.0"
+description = "HeartLine worker: speech timing features, per-line baselines, triage scoring, nurse SMS. Research prototype; not a medical device."
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "-q"

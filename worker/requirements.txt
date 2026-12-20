@@ -1,0 +1,11 @@
+numpy>=1.26
+scipy>=1.11
+soundfile>=0.12
+pandas>=2.1
+matplotlib>=3.8
+requests>=2.31
+python-dotenv>=1.0
+twilio>=9.0
+supabase>=2.4
+webrtcvad-wheels>=2.0.11   # optional; energy VAD is used if this fails to install
+pytest>=8.0
