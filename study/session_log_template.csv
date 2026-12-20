@@ -1,0 +1,7 @@
+participant_code,session_day,date,channel,state,order_in_session,device,secs_after_exertion,borg_breathlessness,call_id_or_file,wav_path,notes,source
+P01,1,2027-01-05,cell,rest,1,Android cell call,,0,,,,volunteer
+P01,1,2027-01-05,landline,rest,2,cordless landline,,0,,,,volunteer
+P01,1,2027-01-05,smartphone_local,rest,3,iPhone voice memo,,0,,,,volunteer
+P01,1,2027-01-05,cell,exertion,4,Android cell call,45,4,,,,volunteer
+P01,1,2027-01-05,landline,exertion,5,cordless landline,50,4,,,,volunteer
+P01,1,2027-01-05,smartphone_local,exertion,6,iPhone voice memo,20,5,,,,volunteer
