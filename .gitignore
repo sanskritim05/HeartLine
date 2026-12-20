@@ -1,0 +1,24 @@
+# secrets
+.env
+.env.*
+!.env.example
+
+# python
+worker/.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# generated data and outputs (regenerate with the scripts)
+worker/demo_audio/
+worker/study_data*/
+worker/study_out*/
+worker/figures_sim/
+
+# node / next
+web/node_modules/
+web/.next/
+web/next-env.d.ts
+web/*.tsbuildinfo
+web/.vercel
+.DS_Store
